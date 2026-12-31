@@ -55,6 +55,10 @@ The Dock and Research projects share **one physical BS-OH102**. We welcome indep
 
 [Report a finding](https://github.com/gabireze/baseus-bs-oh102-research/issues/new/choose) · [Compatibility register](COMPATIBILITY.md) · [AI-assisted methodology](docs/AI-ASSISTED-RESEARCH.md) · [Press kit](PRESS.md) · [Illustrated timeline](https://gabireze.com.br/baseus-bs-oh102-research/press/#figures)
 
+## Press coverage
+
+Featured on **Tom's Hardware** (2026-12-31): [Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon: 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock](https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock). See [PRESS.md](PRESS.md#press-coverage) for the press kit and full coverage list.
+
 ## Executive Summary
 
 Most consumer USB-C multiport hubs are black boxes combining a USB hub controller, an 8051-class USB Power Delivery (`USB-PD`) microcontroller, a DisplayPort-to-HDMI bridge, and a shared external SPI NOR flash chip with no public schematic or documentation.
